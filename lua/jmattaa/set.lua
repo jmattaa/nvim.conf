@@ -22,5 +22,8 @@ vim.o.fillchars = "vert:|,horiz:~"
 vim.o.cmdheight = 1
 vim.o.laststatus = 0
 
+-- clipboard
+vim.o.clipboard = "unnamedplus"
+
 -- Remove netrw banner info cuz it be anoying sometimes
 vim.g.netrw_banner = 0

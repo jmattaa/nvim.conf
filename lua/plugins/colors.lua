@@ -1,5 +1,6 @@
 vim.pack.add {
-    "https://github.com/loctvl842/monokai-pro.nvim"
+    "https://github.com/loctvl842/monokai-pro.nvim",
+    "https://github.com/ello-lithuania/steadfast.nvim",
 }
 
 require("monokai-pro").setup({
